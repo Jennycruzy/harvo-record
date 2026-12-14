@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "owner": "6eZVgMDo36XBA3uDZXFWUYLEHKYUnLrtL5w48mxk2GqK",
+    "coins": [
+      {
+        "mint": "Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump",
+        "symbol": "real",
+        "decimals": 6,
+        "ata": "GTBDD9AfkTS21SLQHzS2AJLHSGs8ZntxTuDZYLCAtV4Z",
+        "budget": "3860024983",
+        "pack": "same"
+      }
+    ],
+    "thresholdPct": 10,
+    "minLossUsd": 1,
+    "maxCostPct": 1,
+    "country": "US"
+  },
+  "hash": "4da1d383f09762d3f08e31aff15629344ee554489dda32214ffd5eaa11db52ba",
+  "grantSig": "5ahqsHCf8CAQTab1BwhRrYZeVLBWPaFQsjJ3rb92DZwsUwyHZGP2kZMQszMNW74DJgezBqc1TxZ72WcBkFeGFvQX"
+}
