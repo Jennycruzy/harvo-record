@@ -875,6 +875,21 @@
         "HARVESTED": 1,
         "NOTHING_TO_DO": 2
       }
+    },
+    {
+      "n": 66,
+      "file": "runs/2026-12-14/2300.json",
+      "slot": "2026-12-14T23:00:02.643Z",
+      "hash": "b7807f3cb92203051ee098dbeee8c5b8a52a003e933d829293edf6546e041a75",
+      "memoSig": "3soGHBWEjMD36SPzTSnA5C4XMdCJMUf9eKfQmvagr44niq99EorCpJ5FTTTqnJ6B1xbTxpK3HbtQ7KunUrMy2UZE",
+      "harvested": 2,
+      "lossUsd": 0.140596,
+      "missed": false,
+      "codes": {
+        "BUDGET_SPENT": 1,
+        "ALREADY_TODAY": 1,
+        "HARVESTED": 2
+      }
     }
   ]
 }
