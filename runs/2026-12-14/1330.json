@@ -1,0 +1,259 @@
+{
+  "slot": "2026-12-14T13:30:03.636Z",
+  "version": "5f17206",
+  "mode": "live",
+  "owners": [
+    {
+      "owner": "BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK",
+      "settingsHash": "81f3af34c70b60d487f75cebf1e8ea2cbb9d42159464eceb2c111b6287e952c3",
+      "coins": [
+        {
+          "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+          "symbol": "WIF",
+          "code": "NOTHING_TO_DO",
+          "sentence": "The coin is not down enough against your cost, so nothing was done.",
+          "numbers": {
+            "priceUsd": 0.11320391655805279,
+            "avgCostUsd": 0.11267099373859149,
+            "lossPct": -0.473,
+            "poolReserveUsd": 3222059.4858,
+            "costSource": "CoinGecko wallet PnL"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "8649482b8443a0efb2508e86e4a63e9fe3b21664b33533e87582871b09de8d66",
+              "fields": {
+                "tokens": 5,
+                "WIF average_buy_price_usd": "0.112670993738591487801232190078600779"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "6c694ec59d0024c10f517f186a3e87445cbeaa39e3f0329b5c7490c017f3c1a9",
+              "fields": {
+                "WIF price_usd": "0.113203916558052792582459979719900215403343044"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "960ca97feccbc6b446d2963cbec8b8a3ca0b2552530263ff5b295caeb15a6bef",
+              "fields": {
+                "solUsd": 57.49
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info",
+              "sha256": "bf7ce3dc8d5a01aad1ecb101a5d07d56505d4722b12f395aee6c059b34842b88",
+              "fields": {
+                "gtScore": 70.62692857142856,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "With Something",
+                  "Dog",
+                  "Animal"
+                ],
+                "categoryIds": [
+                  "with-something",
+                  "dog",
+                  "animal"
+                ],
+                "coingeckoCoinId": "dogwifcoin"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools",
+              "sha256": "7041b8a30ec19dcbdd223c979bdca103d909eaa2ef71941f3f169ee9dbb83a5c",
+              "fields": {
+                "top": {
+                  "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+                  "dex": "raydium",
+                  "reserveUsd": 3222059.4858
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent skipped \"WIF\" because its current price of $0.113 matched the average cost of $0.113, leaving it 0.5% above cost with no loss to act on. Since the coin was not down enough against the cost basis, the rules required no action. The pool size of $3,222,059 did not change this outcome.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        },
+        {
+          "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+          "symbol": "POPCAT",
+          "code": "NOTHING_TO_DO",
+          "sentence": "The coin is not down enough against your cost, so nothing was done.",
+          "numbers": {
+            "priceUsd": 0.02403010620734784,
+            "avgCostUsd": 0.02399001977656473,
+            "lossPct": -0.1671,
+            "poolReserveUsd": 1934256.1548,
+            "costSource": "CoinGecko wallet PnL"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "8649482b8443a0efb2508e86e4a63e9fe3b21664b33533e87582871b09de8d66",
+              "fields": {
+                "tokens": 5,
+                "POPCAT average_buy_price_usd": "0.023990019776564730497783189638949366"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "6c694ec59d0024c10f517f186a3e87445cbeaa39e3f0329b5c7490c017f3c1a9",
+              "fields": {
+                "POPCAT price_usd": "0.0240301062073478381411583739833626152134969408"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "960ca97feccbc6b446d2963cbec8b8a3ca0b2552530263ff5b295caeb15a6bef",
+              "fields": {
+                "solUsd": 57.49
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info",
+              "sha256": "5834bbbe8f84f84858c467c2c2ad8d42e45e46e83bc878e1c3d3de4bf65de4db",
+              "fields": {
+                "gtScore": 51.033253246753254,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Animal",
+                  "Cat",
+                  "Murad Picks"
+                ],
+                "categoryIds": [
+                  "animal",
+                  "cat",
+                  "murad-picks"
+                ],
+                "coingeckoCoinId": "popcat"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/pools",
+              "sha256": "d4a7870ccfbfbf0ecf443c971424b24d4e5040bf37e6ce93753cdf0cd8e4ae9c",
+              "fields": {
+                "top": {
+                  "address": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+                  "dex": "raydium",
+                  "reserveUsd": 1934256.1548
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent skipped \"POPCAT\" because its price of $0.024 matched the average cost of $0.024, leaving it only 0.2% above cost with no loss to act on. Since the coin was not down enough against the cost basis, the agent took no action. The pool held $1,934,256 but this did not change the decision.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        },
+        {
+          "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+          "symbol": "FARTCOIN",
+          "code": "NOTHING_TO_DO",
+          "sentence": "The coin is not down enough against your cost, so nothing was done.",
+          "numbers": {
+            "priceUsd": 0.05823820617797217,
+            "avgCostUsd": 0.05766759439046818,
+            "lossPct": -0.9895,
+            "poolReserveUsd": 3574456.3297,
+            "costSource": "Solana transactions, priced by CoinGecko"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "8649482b8443a0efb2508e86e4a63e9fe3b21664b33533e87582871b09de8d66",
+              "fields": {
+                "tokens": 5,
+                "FARTCOIN average_buy_price_usd": null
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "6c694ec59d0024c10f517f186a3e87445cbeaa39e3f0329b5c7490c017f3c1a9",
+              "fields": {
+                "FARTCOIN price_usd": "0.058238206177972174982980833363749995020315068"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "960ca97feccbc6b446d2963cbec8b8a3ca0b2552530263ff5b295caeb15a6bef",
+              "fields": {
+                "solUsd": 57.49
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/info",
+              "sha256": "c343ab11985225b6f06667b7e096c22633933e63b5b0efe213429a19f27395a8",
+              "fields": {
+                "gtScore": 63.58594155844155,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Pump Fun",
+                  "Ai",
+                  "Ai Agents",
+                  "Nmurad Picks"
+                ],
+                "categoryIds": [
+                  "pump-fun",
+                  "ai",
+                  "ai-agents",
+                  "nmurad-picks"
+                ],
+                "coingeckoCoinId": "fartcoin"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/pools",
+              "sha256": "07cb3a5d5a454fc8a224a06101bcced8994347f11aff8cf835b3a1d595f16610",
+              "fields": {
+                "top": {
+                  "address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+                  "dex": "raydium",
+                  "reserveUsd": 3574456.3297
+                }
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/trades",
+              "sha256": "2723db8603ddbd477486f30e3b0d6000e06b967058697df37c17f3eebcd1b062",
+              "fields": {
+                "trades": 3,
+                "page": 1
+              }
+            },
+            {
+              "endpoint": "/coins/solana/market_chart/range",
+              "sha256": "69eb0bde8ac2f332af5f6b533fd01174b684e6ec848011d62d65cbb074708fb1",
+              "fields": {
+                "points": 24,
+                "from": 1797177146,
+                "to": 1797184346
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent checked \"FARTCOIN\" and saw its price was $0.0582 against an average cost of $0.0577, making it 1.0% above cost with no loss. Since the coin was not down enough against the cost basis, the agent took no action. The pool held $3,574,456.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        }
+      ]
+    }
+  ],
+  "durationMs": 32303,
+  "n": 47,
+  "prevHash": "dfcc70eb36b7dd995333af48dd3a119c42d630a0ca0b88fac1638c80b4425177",
+  "hash": "f386d64f198165568e77a255d97ee7ac012b26250c28db040a77af645a284407",
+  "memoSig": "3S7HmwV6oZyMTFjqTLNevH13iU8opbYdKobfRUXCia95kf7JUetMAEoogWjDfgqtQGGa1k9jh7tGSP2c2N3TTQ1a"
+}
