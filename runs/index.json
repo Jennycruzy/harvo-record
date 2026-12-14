@@ -333,6 +333,19 @@
       "codes": {
         "NOTHING_TO_DO": 3
       }
+    },
+    {
+      "n": 25,
+      "file": "runs/2026-12-14/0230.json",
+      "slot": "2026-12-14T02:30:03.597Z",
+      "hash": "0d34bcd9f28fb6f12efb9c18c3e63bc220b2e9d7d68a973aebf732af2bf4a05c",
+      "memoSig": "66jaFeE4mv7KudVJPr78rMfgZjtWAYvCn2bKAmscQk3xnT95XdgHKajKPaznw6U84T8fKtYTG7ZAVUBBzh2EWoh5",
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "NOTHING_TO_DO": 3
+      }
     }
   ]
 }
