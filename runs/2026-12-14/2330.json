@@ -1,0 +1,306 @@
+{
+  "slot": "2026-12-14T23:30:03.458Z",
+  "version": "59b80a3",
+  "mode": "live",
+  "owners": [
+    {
+      "owner": "6eZVgMDo36XBA3uDZXFWUYLEHKYUnLrtL5w48mxk2GqK",
+      "settingsHash": "4da1d383f09762d3f08e31aff15629344ee554489dda32214ffd5eaa11db52ba",
+      "coins": [
+        {
+          "mint": "Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump",
+          "symbol": "real",
+          "code": "BUDGET_SPENT",
+          "sentence": "Harvest budget used up. Top up to keep harvesting.",
+          "numbers": {
+            "costSource": "Cost reset by the Harvo harvest in run 59 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/6eZVgMDo36XBA3uDZXFWUYLEHKYUnLrtL5w48mxk2GqK/pnl",
+              "sha256": "4f27ae19c07a6723514d0ed182f49fc52a895627b819882d29848015412bd1bd",
+              "fields": {
+                "tokens": 35,
+                "real average_buy_price_usd": "0.001450274672227094703709029538420898"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump",
+              "sha256": "6deef3dcda5daabe75213b66f4933bf14525ba882b1f9efe1483cf64e79d90f0",
+              "fields": {
+                "real price_usd": "0.0000178592605487462540805155943104465972981620165"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "f8783859982387bd1e5ce7bfd35221971df80f6c54f7b6dd9c01c5ebfdaded9f",
+              "fields": {
+                "solUsd": 55.5
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump/info",
+              "sha256": "d73873d71119316b443ccf34989d907ac456b816ea2dfb8985b5ca92c887eee6",
+              "fields": {
+                "gtScore": 58.96103896103896,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Pump Fun"
+                ],
+                "categoryIds": [
+                  "pump-fun"
+                ],
+                "coingeckoCoinId": "real-2"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump/pools",
+              "sha256": "8d720ccfeb299086180a8b3b1552c084e0acab35354ad7b23a389d7d00c6f5c8",
+              "fields": {
+                "top": {
+                  "address": "EqPmJHLXEJGRTG8iChVqqK78uv228tSpJpM5oztQwDNF",
+                  "dex": "raydium",
+                  "reserveUsd": 15472.5269
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "Harvest budget used up. Top up to keep harvesting.",
+            "source": "template"
+          }
+        }
+      ]
+    },
+    {
+      "owner": "BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK",
+      "settingsHash": "81f3af34c70b60d487f75cebf1e8ea2cbb9d42159464eceb2c111b6287e952c3",
+      "coins": [
+        {
+          "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+          "symbol": "WIF",
+          "code": "ALREADY_TODAY",
+          "sentence": "This coin was already harvested today (UTC). One harvest per coin per day.",
+          "numbers": {
+            "costSource": "Cost reset by the Harvo harvest in run 65 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "f095d584f9293edf52fef8e60a63a58d505415f730a19c8a568900fe3d378834",
+              "fields": {
+                "tokens": 5,
+                "WIF average_buy_price_usd": "0.112670993738591487801232190078600779"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "9d45688eb5f5d58f44856d994fb3eec3aa14c272476469ae1b04f10c0706a778",
+              "fields": {
+                "WIF price_usd": "0.105149553187721533517144891724493561719580086"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "f8783859982387bd1e5ce7bfd35221971df80f6c54f7b6dd9c01c5ebfdaded9f",
+              "fields": {
+                "solUsd": 55.5
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info",
+              "sha256": "a9f85a5647e1580ea7434f70cc15aa6c1c35df9e6680f890113d6cb9eeef1109",
+              "fields": {
+                "gtScore": 84.00000000000001,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "With Something",
+                  "Dog",
+                  "Animal"
+                ],
+                "categoryIds": [
+                  "with-something",
+                  "dog",
+                  "animal"
+                ],
+                "coingeckoCoinId": "dogwifcoin"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools",
+              "sha256": "e446c1fcf9d2c9f35bc28c15f375db898ca5f2c1241d1b7cfbbcba23da51081d",
+              "fields": {
+                "top": {
+                  "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+                  "dex": "raydium",
+                  "reserveUsd": 3064962.6379
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "This coin was already harvested today (UTC). One harvest per coin per day.",
+            "source": "template"
+          }
+        },
+        {
+          "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+          "symbol": "POPCAT",
+          "code": "ALREADY_TODAY",
+          "sentence": "This coin was already harvested today (UTC). One harvest per coin per day.",
+          "numbers": {
+            "costSource": "Cost reset by the Harvo harvest in run 66 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "f095d584f9293edf52fef8e60a63a58d505415f730a19c8a568900fe3d378834",
+              "fields": {
+                "tokens": 5,
+                "POPCAT average_buy_price_usd": "0.023990019776564730497783189638949366"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "9d45688eb5f5d58f44856d994fb3eec3aa14c272476469ae1b04f10c0706a778",
+              "fields": {
+                "POPCAT price_usd": "0.0225974984864592354291618147895425568387978698"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "f8783859982387bd1e5ce7bfd35221971df80f6c54f7b6dd9c01c5ebfdaded9f",
+              "fields": {
+                "solUsd": 55.5
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info",
+              "sha256": "043695dae32458e7047d44534bee2cb087c812c2a7f3eef2e63515ea64df2c2b",
+              "fields": {
+                "gtScore": 52.489500000000014,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Animal",
+                  "Cat",
+                  "Murad Picks"
+                ],
+                "categoryIds": [
+                  "animal",
+                  "cat",
+                  "murad-picks"
+                ],
+                "coingeckoCoinId": "popcat"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/pools",
+              "sha256": "b915c51efdd03cca0659ab25f4632255b1cc21ca2f94303f38cb1748e0b9f1f0",
+              "fields": {
+                "top": {
+                  "address": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+                  "dex": "raydium",
+                  "reserveUsd": 1845145.8826
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "This coin was already harvested today (UTC). One harvest per coin per day.",
+            "source": "template"
+          }
+        },
+        {
+          "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+          "symbol": "FARTCOIN",
+          "code": "ALREADY_TODAY",
+          "sentence": "This coin was already harvested today (UTC). One harvest per coin per day.",
+          "numbers": {
+            "costSource": "Cost reset by the Harvo harvest in run 66 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "f095d584f9293edf52fef8e60a63a58d505415f730a19c8a568900fe3d378834",
+              "fields": {
+                "tokens": 5,
+                "FARTCOIN average_buy_price_usd": null
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "9d45688eb5f5d58f44856d994fb3eec3aa14c272476469ae1b04f10c0706a778",
+              "fields": {
+                "FARTCOIN price_usd": "0.054194773576677924033915107984523451665833015"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "f8783859982387bd1e5ce7bfd35221971df80f6c54f7b6dd9c01c5ebfdaded9f",
+              "fields": {
+                "solUsd": 55.5
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/info",
+              "sha256": "dbd4a3b9f8bd54f4ff3d259f3bc4108a803b49ff8aa03e2b3e9ed0d5a51b7503",
+              "fields": {
+                "gtScore": 63.58594155844155,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Pump Fun",
+                  "Ai",
+                  "Ai Agents",
+                  "Nmurad Picks"
+                ],
+                "categoryIds": [
+                  "pump-fun",
+                  "ai",
+                  "ai-agents",
+                  "nmurad-picks"
+                ],
+                "coingeckoCoinId": "fartcoin"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/pools",
+              "sha256": "a93831c67a89c64ad3a185675dff2108b6facdeaa39f134fc660793a2fb2099c",
+              "fields": {
+                "top": {
+                  "address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+                  "dex": "raydium",
+                  "reserveUsd": 3403216.3456
+                }
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/trades",
+              "sha256": "2723db8603ddbd477486f30e3b0d6000e06b967058697df37c17f3eebcd1b062",
+              "fields": {
+                "trades": 3,
+                "page": 1
+              }
+            }
+          ],
+          "reason": {
+            "text": "This coin was already harvested today (UTC). One harvest per coin per day.",
+            "source": "template"
+          }
+        }
+      ]
+    }
+  ],
+  "durationMs": 5772,
+  "n": 67,
+  "prevHash": "b7807f3cb92203051ee098dbeee8c5b8a52a003e933d829293edf6546e041a75",
+  "hash": "a0a7ac989dd3710fe0c6927502eda8d9d7e1cb4b15e7a7e547cf7177f90de426",
+  "memoSig": "4mf7jC15vUNqbyRN8k2XXBZo26iJ95L47oqNRgunJRyBvzFkWHWL8z7KHBggz72W6xuCktBg7WGECx4zr4XmnMG9"
+}
