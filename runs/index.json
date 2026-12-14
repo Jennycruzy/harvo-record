@@ -554,6 +554,19 @@
       "codes": {
         "NOTHING_TO_DO": 3
       }
+    },
+    {
+      "n": 42,
+      "file": "runs/2026-12-14/1100.json",
+      "slot": "2026-12-14T11:00:03.046Z",
+      "hash": "b4f8260a819c4869f39f93d5277a330d21b2cd40e71079992b451d078c6c2366",
+      "memoSig": "5vLcGn5mVUYkhGhQFYmeKVCRUUj6uxrSFY5gmevNXcaCLSVz9jxRASemyXF7y3LBi5PVzNf5DnoQTZHVxGNy3qqz",
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "NOTHING_TO_DO": 3
+      }
     }
   ]
 }
