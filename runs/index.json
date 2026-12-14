@@ -528,6 +528,19 @@
       "codes": {
         "NOTHING_TO_DO": 3
       }
+    },
+    {
+      "n": 40,
+      "file": "runs/2026-12-14/1000.json",
+      "slot": "2026-12-14T10:00:04.170Z",
+      "hash": "737f1fa9a5f8fbd445b50b5a608a49fbdc2bda5caa53708ee7875141af6d70aa",
+      "memoSig": "5SLPY9wdKEX3nLmbuXZzXeeTYX9jSJvaiW7sVFyRMTC82DegS4YQLvErPf2jMMNmyndaQku94UvyYwpNAjE4dKxV",
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "NOTHING_TO_DO": 3
+      }
     }
   ]
 }
