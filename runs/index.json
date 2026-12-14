@@ -776,6 +776,20 @@
         "PENDING": 1,
         "NOTHING_TO_DO": 3
       }
+    },
+    {
+      "n": 59,
+      "file": "runs/2026-12-14/1930.json",
+      "slot": "2026-12-14T19:30:02.857Z",
+      "hash": "195281e1ef77cb6fef46f23b38f862ee972214cffe0dd51ac9dc84c2b010f9df",
+      "memoSig": "5Fqvmibb6ojLWENsraLsgjRmh4nWCKQZqVx5QGUyDkbeXbSucntRf8PoFuRQLwLYHiqURHti5ZDuiVmAhyxEqpMu",
+      "harvested": 1,
+      "lossUsd": 5.528802,
+      "missed": false,
+      "codes": {
+        "HARVESTED": 1,
+        "NOTHING_TO_DO": 3
+      }
     }
   ]
 }
