@@ -2674,6 +2674,20 @@
         "BUDGET_SPENT": 2,
         "NOTHING_TO_DO": 2
       }
+    },
+    {
+      "n": 194,
+      "file": "runs/2026-12-17/1500.json",
+      "slot": "2026-12-17T15:00:03.871Z",
+      "hash": "03121652e1b5c043e8c52a53490535c663424f9f92986a4f330fa046c1b239fd",
+      "memoSig": "zHXMA3XTKcVhrHz8EPghPcoAMbxnBqTEyKMEViszooLfESo363m7UgnWtGJovFfyj3KrcLt7NkhhBLUMu3XhbSr",
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "BUDGET_SPENT": 2,
+        "NOTHING_TO_DO": 2
+      }
     }
   ]
 }
