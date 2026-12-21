@@ -5250,6 +5250,20 @@
         "BUDGET_SPENT": 2,
         "NOTHING_TO_DO": 2
       }
+    },
+    {
+      "n": 378,
+      "file": "runs/2026-12-21/1100.json",
+      "slot": "2026-12-21T11:00:02.263Z",
+      "hash": "9195622c21cb01e42c9f0840d9f231906cbb8cf482e47085cc845c4632d0edcb",
+      "memoSig": null,
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "BUDGET_SPENT": 2,
+        "NOTHING_TO_DO": 2
+      }
     }
   ]
 }
