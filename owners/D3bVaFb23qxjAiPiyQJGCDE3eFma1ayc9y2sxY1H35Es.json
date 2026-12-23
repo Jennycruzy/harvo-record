@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "owner": "D3bVaFb23qxjAiPiyQJGCDE3eFma1ayc9y2sxY1H35Es",
+    "coins": [
+      {
+        "mint": "5VQU99fFZrzuhLcp6qkUjKz5UPPteNKhQngHGyeF24V1",
+        "symbol": "IQ",
+        "decimals": 6,
+        "ata": "2YnSV2c6zbEHBApe5GY2kXtSE1VJndVg5LPVyUD1eGEE",
+        "budget": "1760189668",
+        "pack": "same"
+      },
+      {
+        "mint": "8XLobbxncGMuaNiSZ2eymJW73RHihfC7gwkW8kuvpump",
+        "symbol": "CULT",
+        "decimals": 6,
+        "ata": "HjYMvTQLcDQn1xSs8rBhspnNNjhS6Lfms2gnHRwdHg3A",
+        "budget": "15946996282",
+        "pack": "same"
+      }
+    ],
+    "thresholdPct": 10,
+    "minLossUsd": 1,
+    "maxCostPct": 1,
+    "country": "US"
+  },
+  "hash": "d649a515b69d82850b778733b04fac6616c402b64436f5828f9335166fd9fbfa",
+  "grantSig": "2RGTMHSLWtoS5USwuKw7B93z1EzuvJGS7F14MsKZtpoec188jK2fgsYfDbXTwKD1wymTxrevhApkiQfu3H4rJ87L"
+}
