@@ -6768,6 +6768,21 @@
         "NOTHING_TO_DO": 2,
         "REVOKED": 2
       }
+    },
+    {
+      "n": 486,
+      "file": "runs/2026-12-23/1700.json",
+      "slot": "2026-12-23T17:00:03.070Z",
+      "hash": "9eb45ef2c559ce45105102c310159f4a459fbef538672851db0e8376c10d0910",
+      "memoSig": "5YRFTAoSLMbXUU7uaWb77xNXFirddpXrEDPS8WrBTubfAgzLTKGWS7ZA4d63YmwRUH1x8Sn3pitdRxKM1sLzkFwp",
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "BUDGET_SPENT": 2,
+        "NOTHING_TO_DO": 2,
+        "REVOKED": 2
+      }
     }
   ]
 }
