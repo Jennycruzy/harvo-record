@@ -7849,6 +7849,21 @@
         "NOTHING_TO_DO": 2,
         "REVOKED": 2
       }
+    },
+    {
+      "n": 558,
+      "file": "runs/2026-12-25/0500.json",
+      "slot": "2026-12-25T05:00:03.371Z",
+      "hash": "595c79469f8ce442df1d86c93bbed3988fdd5ba940c7806d38dbb5cb61ad291c",
+      "memoSig": null,
+      "harvested": 0,
+      "lossUsd": 0,
+      "missed": false,
+      "codes": {
+        "BUDGET_SPENT": 2,
+        "NOTHING_TO_DO": 2,
+        "REVOKED": 2
+      }
     }
   ]
 }
