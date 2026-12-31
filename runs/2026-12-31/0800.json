@@ -1,0 +1,484 @@
+{
+  "slot": "2026-12-31T08:00:04.097Z",
+  "version": "db6dd26",
+  "mode": "live",
+  "owners": [
+    {
+      "owner": "6eZVgMDo36XBA3uDZXFWUYLEHKYUnLrtL5w48mxk2GqK",
+      "settingsHash": "4da1d383f09762d3f08e31aff15629344ee554489dda32214ffd5eaa11db52ba",
+      "coins": [
+        {
+          "mint": "Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump",
+          "symbol": "real",
+          "code": "BUDGET_SPENT",
+          "sentence": "The budget was used, by design: one harvest per grant. After the harvest the cost of the coin reset to the price it was bought back at, so it is no longer below cost and there is nothing left to harvest on it. Top up only for a coin that falls again.",
+          "numbers": {
+            "costSource": "Cost reset by the Harvo harvest in run 59 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/6eZVgMDo36XBA3uDZXFWUYLEHKYUnLrtL5w48mxk2GqK/pnl",
+              "sha256": "1a3152374d2490fdeb60a6dc4fb2da1b0da1b634c73c99cdd40beba9320d7ece",
+              "fields": {
+                "tokens": 35,
+                "real average_buy_price_usd": "0.001450274672227094703709029538420898"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump",
+              "sha256": "852fc61c70d772b6d04791b5b638a21349dbbd0fd8e5bece3df2fdeaf55a1285",
+              "fields": {
+                "real price_usd": "0.000019222093319490498421284002682459955933872013"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "082608a71cb19e96fae17abdea857bdc97674dd7e5b22d01152a376e17b69236",
+              "fields": {
+                "solUsd": 60.98
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump/info",
+              "sha256": "e98be07be770a0fbb01dc2fb3813a3fe0a09cffcbfb37cfe0242694f1bc837fa",
+              "fields": {
+                "gtScore": 58.96103896103896,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Pump Fun"
+                ],
+                "categoryIds": [
+                  "pump-fun"
+                ],
+                "coingeckoCoinId": "real-2"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/Cy4DSbZW4CE6cG6HDqQFhXxpHTdm41SY9hBB1JG6pump/pools",
+              "sha256": "5e9f265cda1f583b3ae65e1654cdc188c0de0149aa5085ae0279ec99b24951c7",
+              "fields": {
+                "top": {
+                  "address": "EqPmJHLXEJGRTG8iChVqqK78uv228tSpJpM5oztQwDNF",
+                  "dex": "raydium",
+                  "reserveUsd": 17026.6798
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent harvested \"real\" once per grant design. After harvest, the coin's cost reset to its buyback price, so it is no longer below cost. Nothing remains to harvest unless the price falls again.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        }
+      ]
+    },
+    {
+      "owner": "BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK",
+      "settingsHash": "81f3af34c70b60d487f75cebf1e8ea2cbb9d42159464eceb2c111b6287e952c3",
+      "coins": [
+        {
+          "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+          "symbol": "WIF",
+          "code": "BUDGET_SPENT",
+          "sentence": "The budget was used, by design: one harvest per grant. After the harvest the cost of the coin reset to the price it was bought back at, so it is no longer below cost and there is nothing left to harvest on it. Top up only for a coin that falls again.",
+          "numbers": {
+            "costSource": "Cost reset by the Harvo harvest in run 104 on 15 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "ac87cdff1a9d95dd333931f012807817d8a67d12c02f57f389e813255ec0d258",
+              "fields": {
+                "tokens": 5,
+                "WIF average_buy_price_usd": "0.112670993738591487801232190078600779"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "14bd714290ef81fa8f6362784cdcccb4b96737cedd0bd15ce899f3c3a0328c4e",
+              "fields": {
+                "WIF price_usd": "0.1185215504642340796950577430335747079624312"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "082608a71cb19e96fae17abdea857bdc97674dd7e5b22d01152a376e17b69236",
+              "fields": {
+                "solUsd": 60.98
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info",
+              "sha256": "76767f7b850cba219d7fbfcfa961706b8de8b6da034c70463bcc380b8654437c",
+              "fields": {
+                "gtScore": 86.49350649350649,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "With Something",
+                  "Dog",
+                  "Animal"
+                ],
+                "categoryIds": [
+                  "with-something",
+                  "dog",
+                  "animal"
+                ],
+                "coingeckoCoinId": "dogwifcoin"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools",
+              "sha256": "c42a52a85d8cbebcc98718458ee99e2765754ce6d74ca7556ef54a2db3fac417",
+              "fields": {
+                "top": {
+                  "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+                  "dex": "raydium",
+                  "reserveUsd": 3422298.4524
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent skipped \"WIF\" because the single allowed harvest for this grant was already used. After that harvest the cost basis reset to the buyback price, so the coin is no longer below cost and nothing remains to harvest. A new harvest would only trigger if the price falls again.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        },
+        {
+          "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+          "symbol": "POPCAT",
+          "code": "NOTHING_TO_DO",
+          "sentence": "The coin is not down enough against your cost, so nothing was done.",
+          "numbers": {
+            "priceUsd": 0.02679314889780485,
+            "avgCostUsd": 0.022379187170349833,
+            "lossPct": -19.7235,
+            "poolReserveUsd": 2116511.6502,
+            "costSource": "Cost reset by the Harvo harvest in run 66 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "ac87cdff1a9d95dd333931f012807817d8a67d12c02f57f389e813255ec0d258",
+              "fields": {
+                "tokens": 5,
+                "POPCAT average_buy_price_usd": "0.023990019776564730497783189638949366"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "14bd714290ef81fa8f6362784cdcccb4b96737cedd0bd15ce899f3c3a0328c4e",
+              "fields": {
+                "POPCAT price_usd": "0.026793148897804851368932403447340785869096457"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "082608a71cb19e96fae17abdea857bdc97674dd7e5b22d01152a376e17b69236",
+              "fields": {
+                "solUsd": 60.98
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info",
+              "sha256": "6905c5319539aadd4c646271be32eaf6c7328d77c77565ff792ff914de3e73ab",
+              "fields": {
+                "gtScore": 92.20779220779221,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Animal",
+                  "Cat",
+                  "Murad Picks"
+                ],
+                "categoryIds": [
+                  "animal",
+                  "cat",
+                  "murad-picks"
+                ],
+                "coingeckoCoinId": "popcat"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/pools",
+              "sha256": "f1096b732e49853b605fb752ec04ecb73b61bac22c358be8c688598267c18e86",
+              "fields": {
+                "top": {
+                  "address": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+                  "dex": "raydium",
+                  "reserveUsd": 2116511.6502
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent skipped \"POPCAT\" because its price of $0.02679 was 19.7% above the average cost of $0.02238, meaning the coin was not down enough to trigger action. Since there was no loss relative to the cost basis, the agent did nothing despite the pool holding $2,116,512.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        },
+        {
+          "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+          "symbol": "FARTCOIN",
+          "code": "NOTHING_TO_DO",
+          "sentence": "The coin is not down enough against your cost, so nothing was done.",
+          "numbers": {
+            "priceUsd": 0.0658812147157594,
+            "avgCostUsd": 0.05383958240310084,
+            "lossPct": -22.3658,
+            "poolReserveUsd": 3939926.8894,
+            "costSource": "Cost reset by the Harvo harvest in run 66 on 14 Dec 2026"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/pnl",
+              "sha256": "ac87cdff1a9d95dd333931f012807817d8a67d12c02f57f389e813255ec0d258",
+              "fields": {
+                "tokens": 5,
+                "FARTCOIN average_buy_price_usd": null
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+              "sha256": "14bd714290ef81fa8f6362784cdcccb4b96737cedd0bd15ce899f3c3a0328c4e",
+              "fields": {
+                "FARTCOIN price_usd": "0.065881214715759397780055808437417254508821386"
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "082608a71cb19e96fae17abdea857bdc97674dd7e5b22d01152a376e17b69236",
+              "fields": {
+                "solUsd": 60.98
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/info",
+              "sha256": "67a0f26cb54127bca526ac4841b00122b84b6f0b3d8681ea989e21550a266476",
+              "fields": {
+                "gtScore": 80.72902597402597,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Pump Fun",
+                  "Ai",
+                  "Ai Agents",
+                  "Nmurad Picks"
+                ],
+                "categoryIds": [
+                  "pump-fun",
+                  "ai",
+                  "ai-agents",
+                  "nmurad-picks"
+                ],
+                "coingeckoCoinId": "fartcoin"
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/pools",
+              "sha256": "616f21561ac048052b9fbda5af4da6420a4f1167a769cd37fe44c02e98259caa",
+              "fields": {
+                "top": {
+                  "address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+                  "dex": "raydium",
+                  "reserveUsd": 3939926.8894
+                }
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/wallets/BUNwbMn4zG1eU6HHDxPmEPT2ue2EY5PazimFFqiRzeTK/trades",
+              "sha256": "af66f36b9b4d824657f806fd5eb4599651df3398b2e39f477a0071033fe3ece7",
+              "fields": {
+                "trades": 2,
+                "page": 1
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent checked \"FARTCOIN\" and saw its price was $0.06588, which is 22.4% above the average cost of $0.05384. Since the coin was not down enough against the cost, there was no loss to act on. The pool held $3,939,927, but the price condition meant nothing was done.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        }
+      ]
+    },
+    {
+      "owner": "D3bVaFb23qxjAiPiyQJGCDE3eFma1ayc9y2sxY1H35Es",
+      "settingsHash": "d649a515b69d82850b778733b04fac6616c402b64436f5828f9335166fd9fbfa",
+      "coins": [
+        {
+          "mint": "5VQU99fFZrzuhLcp6qkUjKz5UPPteNKhQngHGyeF24V1",
+          "symbol": "IQ",
+          "code": "REVOKED",
+          "sentence": "The permission was revoked, so the agent stopped for this coin.",
+          "numbers": {
+            "costSource": "CoinGecko wallet PnL"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/D3bVaFb23qxjAiPiyQJGCDE3eFma1ayc9y2sxY1H35Es/pnl",
+              "sha256": "68e26d390b0c29c83771f34dec05a4b53fe5ebe43db785e356d432946ed23531",
+              "fields": {
+                "tokens": 100,
+                "IQ average_buy_price_usd": "0.004122387927679669134654632875582716"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/5VQU99fFZrzuhLcp6qkUjKz5UPPteNKhQngHGyeF24V1,8XLobbxncGMuaNiSZ2eymJW73RHihfC7gwkW8kuvpump",
+              "sha256": "5971cc612426347930a341e0f3250aa614891196ad33f2eccab0cecb7f9db9f6",
+              "fields": {
+                "IQ price_usd": null
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "082608a71cb19e96fae17abdea857bdc97674dd7e5b22d01152a376e17b69236",
+              "fields": {
+                "solUsd": 60.98
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/5VQU99fFZrzuhLcp6qkUjKz5UPPteNKhQngHGyeF24V1/info",
+              "sha256": "96aa6f3538f27bd2e85168dcf88a21e7d6ae997fc92b2a9d8e5acc0342623535",
+              "fields": {
+                "gtScore": 48.311688311688314,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [],
+                "categoryIds": [],
+                "coingeckoCoinId": null
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/5VQU99fFZrzuhLcp6qkUjKz5UPPteNKhQngHGyeF24V1/pools",
+              "sha256": "5238fae887365f3e2b7bb6a65104e3d7a240bbd91a4555b1ff60d72afcdae79d",
+              "fields": {
+                "top": {
+                  "address": "AQZGp5fRnBBKoFK3HriA7jP43FRZsiSaeWKKvuJPnPFx",
+                  "dex": "meteora",
+                  "reserveUsd": 19801.1315
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent checked the permission for \"IQ\" and found it had been revoked. Because the permission was no longer valid, the agent stopped processing this coin.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        },
+        {
+          "mint": "8XLobbxncGMuaNiSZ2eymJW73RHihfC7gwkW8kuvpump",
+          "symbol": "CULT",
+          "code": "REVOKED",
+          "sentence": "The permission was revoked, so the agent stopped for this coin.",
+          "numbers": {
+            "costSource": "CoinGecko wallet PnL"
+          },
+          "cg": [
+            {
+              "endpoint": "/onchain/wallets/D3bVaFb23qxjAiPiyQJGCDE3eFma1ayc9y2sxY1H35Es/pnl",
+              "sha256": "68e26d390b0c29c83771f34dec05a4b53fe5ebe43db785e356d432946ed23531",
+              "fields": {
+                "tokens": 100,
+                "CULT average_buy_price_usd": "0.000277571115003003602096412397566702"
+              }
+            },
+            {
+              "endpoint": "/onchain/simple/networks/solana/token_price/5VQU99fFZrzuhLcp6qkUjKz5UPPteNKhQngHGyeF24V1,8XLobbxncGMuaNiSZ2eymJW73RHihfC7gwkW8kuvpump",
+              "sha256": "5971cc612426347930a341e0f3250aa614891196ad33f2eccab0cecb7f9db9f6",
+              "fields": {
+                "CULT price_usd": null
+              }
+            },
+            {
+              "endpoint": "/simple/price",
+              "sha256": "082608a71cb19e96fae17abdea857bdc97674dd7e5b22d01152a376e17b69236",
+              "fields": {
+                "solUsd": 60.98
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/8XLobbxncGMuaNiSZ2eymJW73RHihfC7gwkW8kuvpump/info",
+              "sha256": "6c8a6a673b5e98627a15e786872cb6cc889657950efd51141adb4321b442b0d6",
+              "fields": {
+                "gtScore": 46.493506493506494,
+                "mintAuthority": "no",
+                "freezeAuthority": "no",
+                "isHoneypot": "unknown",
+                "categories": [
+                  "Pump Fun"
+                ],
+                "categoryIds": [
+                  "pump-fun"
+                ],
+                "coingeckoCoinId": null
+              }
+            },
+            {
+              "endpoint": "/onchain/networks/solana/tokens/8XLobbxncGMuaNiSZ2eymJW73RHihfC7gwkW8kuvpump/pools",
+              "sha256": "12dc93a7ec6525c6ae487109b612d6f36bbbe8c8dbd83924b6c96776d3a86e24",
+              "fields": {
+                "top": {
+                  "address": "4WSadXJa5KWH3U8SwKRDALfVGTaBpWQXT6LGBSMCJ3S5",
+                  "dex": "pumpswap",
+                  "reserveUsd": 3150.3246
+                }
+              }
+            }
+          ],
+          "reason": {
+            "text": "The agent checked the permission status for \"CULT\" and found it had been revoked. Because the permission was no longer valid, the agent stopped processing this coin.",
+            "source": "model",
+            "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+          }
+        }
+      ]
+    }
+  ],
+  "durationMs": 36558,
+  "watched": {
+    "simulated": true,
+    "at": "2026-12-31T08:00:26.959Z",
+    "wallets": [
+      {
+        "label": "Sample wallet 1",
+        "address": "4Pz3xn96MqBtRKi5AzACMK1SdNWETPGu8YZvarrxQYcY",
+        "code": "WOULD_HARVEST",
+        "symbol": "Bonk",
+        "passed": true,
+        "wouldBookUsd": 5455.862612
+      },
+      {
+        "label": "Sample wallet 2",
+        "address": "BPiunxZKqnVjfyGwxEGDJ8fo2Anc9KZW2w81gpbPRJV3",
+        "code": "WOULD_HARVEST",
+        "symbol": "PYTH",
+        "passed": true,
+        "wouldBookUsd": 4623.857052
+      },
+      {
+        "label": "Sample wallet 3",
+        "address": "EcDFY8Vfiv1J1PNr94tkUf4q3sxEj16BDRxK3YcnhKBE",
+        "code": "WOULD_HARVEST",
+        "symbol": "RAY",
+        "passed": true,
+        "wouldBookUsd": 2969.011602
+      }
+    ],
+    "wouldBookUsd": 13048.73,
+    "coins": 3
+  },
+  "n": 852,
+  "prevHash": "d9b4c66013e0c98a78cf4510c9349c2112fae05a1d92b1e751b47fab78ee236c",
+  "hash": "f6edcab5d3a8a83a90caab50a5f513948c23535077a5fe58695ead2b0544c200",
+  "memoSig": "53nmdwkvzjVyg1KZQ4cMer2Br5A5SSoDPcpqfKjCNodDFz9YuPj4ioRhEeGw7oRr5Rtgymc59RVbRsN5gFz6QomE"
+}
